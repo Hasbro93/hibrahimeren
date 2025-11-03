@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Uzm. Dr. H. İbrahim EREN | Psikiyatrist & Psikoterapist</title>
+  <style>
+    :root {
+      --bg: #f2eee9;
+      --card: rgba(255,255,255,0.88);
+      --ink: #2f2a26;
+      --muted: #6e655f;
+      --radius: 1.2rem;
+      --max: 1100px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: url('./therapy-room.png') no-repeat center center fixed;
+      background-size: cover;
+      color: var(--ink);
+      line-height: 1.6;
+      backdrop-filter: blur(3px);
+    }
+
+    nav {
+      text-align: center;
+      padding: .9rem 1rem;
+      background: rgba(255, 255, 255, 0.85);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      border-bottom: 1px solid rgba(0,0,0,0.08);
+    }
+
+    nav a {
+      margin: 0 1rem;
+      text-decoration: none;
+      color: #4a413a;
+      font-weight: 500;
+      transition: color .2s ease;
+    }
+    nav a:hover { color: #000; }
+
+    .page {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    header.top {
+      display: flex;
+      gap: 1.6rem;
+      align-items: center;
+      margin-top: 1rem;
+      margin-bottom: 1rem;
+      justify-content: center;
+    }
+
+    .photo-wrap {
+      width: 150px;
+      height: 150px;
+      border-radius: 1.4rem;
+      overflow: hidden;
+      background: #dcdcdc;
+      border: 4px solid rgba(255,255,255,0.9);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+      flex: 0 0 150px;
+    }
+    .photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .head-text h1 {
+      margin: 0;
+      font-size: 2.05rem;
+      color: #2e2b27;
+    }
+    .head-text p.role {
+      margin: .2rem 0 0;
+      color: #6a615a;
+      font-weight: 500;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 1.4rem 1.4rem 1.1rem;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+      margin-top: 1rem;
+      backdrop-filter: blur(5px);
+    }
+
+    .two-cols {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 1.5rem;
+      margin-top: 1.4rem;
+      align-items: flex-start;
+    }
+
+    .info-text {
+      font-size: .95rem;
+      color: #4d453f;
+      background: rgba(255,255,255,0.85);
+      padding: 1rem;
+      border-radius: .8rem;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+      backdrop-filter: blur(4px);
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: .6rem;
+    }
+
+    label {
+      font-weight: 600;
+      font-size: .9rem;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: .55rem .6rem;
+      border-radius: .6rem;
+      border: 1px solid rgba(0,0,0,0.1);
+      background: rgba(255,255,255,0.95);
+      font-size: .9rem;
+    }
+
+    textarea { min-height: 140px; resize: vertical; }
+
+    button {
+      background: #3b5bdb;
+      color: #fff;
+      border: none;
+      padding: .6rem 1.2rem;
+      border-radius: .6rem;
+      font-weight: 600;
+      cursor: pointer;
+      width: 120px;
+    }
+    button:hover { opacity: .9; }
+
+    footer {
+      text-align: center;
+      font-size: .8rem;
+      color: #5f5851;
+      margin-top: 2.5rem;
+      background: rgba(255,255,255,0.7);
+      padding: 1rem;
+      border-radius: 1rem;
+    }
+
+    @media (max-width: 850px) {
+      header.top { flex-direction: column; text-align: center; }
+      .two-cols { grid-template-columns: 1fr; }
+      .info-text { order: -1; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Anasayfa</a>
+    <a href="cv.html">Özgeçmiş</a>
+    <a href="blog.html">Blog</a>
+  </nav>
+
+  <div class="page">
+    <header class="top">
+      <div class="photo-wrap">
+        <img src="./profile.jpg" alt="Uzm. Dr. H. İbrahim EREN">
+      </div>
+      <div class="head-text">
+        <h1>Uzm. Dr. H. İbrahim EREN</h1>
+        <p class="role">Psikiyatrist &amp; Psikoterapist</p>
+      </div>
+    </header>
+
+    <div class="card">
+      <h2>Hakkımda</h2>
+  <p>
+    Uzm. Dr. Halil İbrahim Eren, Marmara Üniversitesi Tıp Fakültesi Psikiyatri Anabilim Dalı’nda uzmanlık eğitimini tamamlamıştır. 
+    Klinik ilgi alanları arasında <i>uyumsuz hayal kurma (maladaptive daydreaming)</i>, davranışsal bağımlılıklar, dikkat eksikliği, 
+    dissosiyatif süreçler ve dijital davranış örüntüleri yer almaktadır.
+  </p>
+
+  <p>
+    Bilişsel Davranışçı Terapi, Kabul ve Kararlılık Terapisi (ACT), Duygu Odaklı Terapi ve EMDR gibi çeşitli psikoterapi 
+    yaklaşımlarında eğitim almıştır. Klinik pratiğinde farmakoterapi ve psikoterapiyi birlikte ele alarak bütüncül bir tedavi 
+    anlayışı benimsemektedir.
+  </p>
+
+  <p>
+    Akademik çalışmalarında dijital davranışlar, dikkat süreçleri, dissosiyatif örüntüler ve teknoloji-psikoloji etkileşimi 
+    konularına odaklanmakta; bu alanlarda disiplinlerarası araştırmalar yürütmektedir. 
+    Bunun yanında psikiyatri, kültür ve edebiyat kesişiminde yazılar kaleme almaktadır.
+  </p>
+    </div>
+
+    <div class="two-cols">
+      <div class="info-text">
+        <strong>info@hibrahimeren.com</strong> adresi üzerinden veya yandaki formu kullanarak bana ulaşabilirsiniz.
+      </div>
+
+      <div class="card">
+        <h2>İletişim</h2>
+        <form name="contact" method="POST" data-netlify="true">
+          <input type="hidden" name="form-name" value="contact">
+          <label>İsim-Soyisim
+            <input type="text" name="isim" required>
+          </label>
+          <label>E-mail
+            <input type="email" name="email" required>
+          </label>
+          <label>Mesaj
+            <textarea name="mesaj" required></textarea>
+          </label>
+          <button type="submit">Gönder</button>
+        </form>
+      </div>
+    </div>
+
+    <footer>
+      © 2025 hibrahimeren.com — Tüm hakları saklıdır.
+    </footer>
+  </div>
+</body>
+</html>
